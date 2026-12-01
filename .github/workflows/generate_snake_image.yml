@@ -57,8 +57,8 @@ jobs:
             echo "::warning title=Snake push skipped::Set the SERVERCHAN_SENDKEY secret to enable pushes."
             exit 0
           fi
-          if [[ ! "$SERVERCHAN_SENDKEY" =~ ^sctp([0-9]+)t ]]; then
-            echo "::error title=Snake push failed::SERVERCHAN_SENDKEY is not a ServerChan3 key (sctp...)."
+          if [[ ! "$SERVERCHAN_SENDKEY" =~ ^scx-([0-9]+)- ]]; then
+            echo "::error title=Snake push failed::SERVERCHAN_SENDKEY is not a ServerChan Max key (scx-...)."
             exit 1
           fi
           uid="${BASH_REMATCH[1]}"
@@ -90,12 +90,13 @@ jobs:
 
           Check the [workflow run]($RUN_URL) for detailed logs."
 
-          response=$(curl -sS --fail-with-body --retry 3 \
-            --data-urlencode "title=$title" \
-            --data-urlencode "desp=$desp" \
-            --data-urlencode "short=$short" \
-            --data-urlencode "tags=GitHub" \
-            "https://$uid.push.ft07.com/send/$SERVERCHAN_SENDKEY.send")
-          # The response may carry a read key and the logs are public, so print only the status.
-          jq -r '"code=\(.code // "none") message=\(.message // "")"' <<< "$response"
-          jq -e '(.code // 0) == 0' <<< "$response" > /dev/null
+          body=$(jq -n --arg title "$title" --arg desp "$desp" --arg short "$short" \
+            '{title: $title, desp: $desp, short: $short, tags: ["GitHub"]}')
+          response=$(curl -sS --retry 3 \
+            -H "Authorization: Bearer $SERVERCHAN_SENDKEY" \
+            -H "Content-Type: application/json" \
+            -d "$body" \
+            "https://$uid.max.ft07.com/v1/send")
+          # The logs are public, so print only the push status, not the raw response.
+          jq -r 'if .pushid then "pushid=\(.pushid)" else "code=\(.code // "none") message=\(.message // "")" end' <<< "$response"
+          jq -e '.pushid != null' <<< "$response" > /dev/null

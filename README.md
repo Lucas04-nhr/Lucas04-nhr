@@ -6,6 +6,14 @@
     </picture>
 </p>
 
+<p align="center"> 
+    <img src="https://komarev.com/ghpvc/?username=lucas04-nhr&label=Profile%20views&color=0e75b6&style=flat" alt="lucas04-nhr" /> 
+    <img alt="GitHub User's stars" src="https://img.shields.io/github/stars/Lucas04-nhr?style=flat">
+    <img alt="GitHub followers" src="https://img.shields.io/github/followers/Lucas04-nhr?style=flat">
+</p>
+
+---
+
 ## Hi there!
 
 I'm Haoran Nie (Lucas), an MSc Bioinformatics student at the University of Copenhagen (KU). I'm interested in **microbial genomics**, **microbiome metabolic modelling**, and **evolutionary bioinformatics**. My undergraduate thesis was on [SNP-based analysis of bacterial evolution](https://blog.lucas04.top/blog/graduation-thesis-proposal-20251226/) (in Chinese).

@@ -16,9 +16,9 @@
 
 ## Hi there!
 
-I'm a passionate graduate student at University of Copenhagen (Københavns Universitet, KU), majoring in Bioinformatics.
+I'm Lucas, an MSc Bioinformatics student at the University of Copenhagen (Københavns Universitet, KU). I'm interested in microbial genomics, microbiome metabolic modelling, and evolutionary bioinformatics.
 
-<p align="center"><a href="https://blog.lucas04.top/about" target="_blank">
+<p align="center"><a href="https://go.lucas04.top/about?utm_source=github" target="_blank">
     <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://static.lucas04.top/blog_preview_night.png" />
     <source media="(prefers-color-scheme: light)" srcset="https://static.lucas04.top/blog_preview.png" />
@@ -26,7 +26,15 @@ I'm a passionate graduate student at University of Copenhagen (Københavns Unive
     </picture>
 </a></p>
 
-Learn more about me on my [blog](https://blog.lucas04.top/about).
+Learn more about me on my [blog](https://go.lucas04.top/about?utm_source=github).
+
+## Research
+
+My research interests cover three related areas:
+
+- **Microbial genomics:** reconstructing microbial genomes from metagenomic data and comparing the functions they encode.
+- **Microbiome metabolic modelling:** using genome-scale metabolic models to study what individual microbes can do and how they interact as a community.
+- **Evolutionary bioinformatics:** using genomic variation to study how bacteria evolve and how strains are related. My undergraduate thesis was on SNP-based analysis of bacterial evolution.
 
 ## GitHub Stats
 
@@ -48,4 +56,4 @@ Learn more about me on my [blog](https://blog.lucas04.top/about).
 
 ## Support Me
 
-See [here](https://blog.lucas04.top/support/) for detailed information about how to support me.
+See [here](https://go.lucas04.top/support?utm_source=github) for detailed information about how to support me.

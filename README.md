@@ -10,7 +10,7 @@
 
 I'm Haoran Nie (Lucas), an MSc Bioinformatics student at the University of Copenhagen (KU). I'm interested in **microbial genomics**, **microbiome metabolic modelling**, and **evolutionary bioinformatics**. My undergraduate thesis was on [SNP-based analysis of bacterial evolution](https://blog.lucas04.top/blog/graduation-thesis-proposal-20251226/) (in Chinese).
 
-[Blog](https://blog.lucas04.top/) · [About me](https://go.lucas04.top/about?utm_source=github) · [LinkedIn](https://go.lucas04.top/linkedin) · [Email](https://go.lucas04.top/connect)
+[Blog](https://blog.lucas04.top/) · [About me](https://go.lucas04.top/about?utm_source=github) · [LinkedIn](https://go.lucas04.top/linkedin?utm_source=github) · [Email](https://go.lucas04.top/connect?utm_source=github)
 
 ## Selected Work
 
